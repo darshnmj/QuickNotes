@@ -1,0 +1,29 @@
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Python virtual environment
+env/
+venv/
+
+# Secret credentials
+.env
+frontend/.env
+frontend/.env.*
+
+# Local SQLite database
+db.sqlite3
+
+# Database backup files
+backup.json
+notes_backup.json
+
+# React dependencies and build
+frontend/node_modules/
+frontend/dist/
+
+# Editor and system files
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
